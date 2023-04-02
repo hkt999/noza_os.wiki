@@ -1,4 +1,4 @@
-Thread scheduling is a very low-level and basic function in Microkernel. NozaOS (https://github.com/hkt999/noza_os) puts the main functions of the entire microkernel only in kernel/noza_os. c and context_switch.S, this article explains how to deal with the thread scheduling details between the two cores (core0 and core1) of RP2040 (Pico) in noza_os.c.
+Thread scheduling is a very low-level and basic function in Microkernel. NozaOS (https://github.com/hkt999/noza_os) puts the main functions of the entire microkernel only in kernel/noza_os. c and context_switch.S, this article explains how to deal with the thread scheduling details between the two cores (core0 and core1) of RP2040 (Pico) in *noza_os.c*.
 
 # NozaOS Configuration (noza_config.h)
 The configuration of NozaOS is described in noza_config.h. The design concept of NozaOS is simple, but it must also have certain security. Therefore, the data structure used in NozaOS is pre-configured, and the data itself and the application program are not shared. . Therefore, all the resources used need to be configured in advance. This file is used to describe how NozaOS is configured.
