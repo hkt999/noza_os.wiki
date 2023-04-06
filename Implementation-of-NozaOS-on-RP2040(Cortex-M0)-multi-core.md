@@ -1,4 +1,3 @@
-# Implementation of NozaOS on Cortex-M0+ multi-core
 The ARM Cortex-M0+ is a processor designed for microcontroller applications. Each CPU core has two execution modes: Thread mode and Handler mode. These modes enable the processor to manage the execution of tasks and handle exceptions, respectively.
 
 ## Thread Mode
