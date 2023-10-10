@@ -11,7 +11,8 @@ The design of Noza is partly inspired by the limitations of some real-time opera
 # System Calls
 * `noza_thread_yield()`: Yields the current thread's execution, allowing other threads to run. 
 * `noza_thread_join(uint32_t thread_id)`: Waits for the specified thread to terminate before continuing. 
-* `noza_thread_sleep(uint32_t ms)`: Puts the current thread to sleep for the specified number of milliseconds. 
+* `noza_thread_sleep(int64 us, int64 &remain)`: Puts the current thread to sleep for the specified number of microseconds.
+* `noza_thread_kill(uint32_t thread_id, int sig): Send signal to specified thread.
 * `noza_thread_create(void (*entry)(void *), void *param, uint32_t priority)`: Creates a new thread with the given entry function, parameter, and priority. 
 * `noza_thread_change_priority(uint32_t thread_id, uint32_t priority)`: Changes the priority of the specified thread. 
 * `noza_thread_terminate()`: Terminates the current thread. 
