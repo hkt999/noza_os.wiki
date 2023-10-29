@@ -21,8 +21,8 @@ Trap is used to handle system calls, that is, a system call initiated by an appl
 
 In addition, Interrupt is a core design for handling hardware interrupts. When a hardware device needs to handle input devices such as keyboards and mice, it sends an interrupt, and then the hardware interrupts the currently executing thread, switches to Handle mode and handles the interrupt, after processing, switches back to Thread Mode, and then Return control to the previous process.
 
-![Trap](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*d8Xcxmep-pwMvRBuJBsyzA.png)
-![Interrupt](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*i8iyZl9teXoo2WV_du1jVg.png)
+![Trap](https://miro.medium.com/v2/resize:fit:800/format:webp/1*d8Xcxmep-pwMvRBuJBsyzA.png)
+![Interrupt](https://miro.medium.com/v2/resize:fit:800/format:webp/1*i8iyZl9teXoo2WV_du1jVg.png)
 
 Now that we have discussed the two execution modes of the ARM Cortex-M0+ processor (thread mode and handler mode) and the privileged and unprivileged states in thread mode, let's explore how NozaOS utilizes these modes and states to manage tasks and Provide system services.
 
